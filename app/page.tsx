@@ -1,14 +1,14 @@
 "use client"
 
 import { useRef, useEffect, useState } from "react"
-import { HubPanel, type HubPanelHandle } from "@/components/hub-panel"
-import { JudgmentStack } from "@/components/judgment-stack"
-import { ExternalLog } from "@/components/external-log"
-import { DndContextProvider } from "@/components/dnd-context-provider"
-import { CommandPalette } from "@/components/command-palette"
-import { MobileView } from "@/components/mobile-view"
-import { useThemeStore } from "@/lib/store"
-import { useMediaQuery } from "@/hooks/use-media-query"
+import { HubPanel, type HubPanelHandle } from "@/src/features/judgment/hub-panel"
+import { JudgmentStack } from "@/src/features/judgment/judgment-stack"
+import { ExternalLog } from "@/src/features/judgment/external-log"
+import { DndContextProvider } from "@/src/features/judgment/dnd-context-provider"
+import { CommandPalette } from "@/src/features/judgment/command-palette"
+import { MobileView } from "@/src/features/judgment/mobile-view"
+import { useThemeStore } from "@/src/store/taskStore"
+import { useMediaQuery } from "@/src/hooks/use-media-query"
 
 export default function Home() {
   const hubPanelRef = useRef<HubPanelHandle>(null)
